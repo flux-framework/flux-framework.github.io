@@ -631,10 +631,6 @@
     ],
     "flux-framework/flux-core": [
         {
-            "total": 22,
-            "week": "2025-12-01"
-        },
-        {
             "total": 32,
             "week": "2025-12-08"
         },
@@ -837,6 +833,10 @@
         {
             "total": 74,
             "week": "2026-11-23"
+        },
+        {
+            "total": 0,
+            "week": "2026-11-30"
         }
     ],
     "flux-framework/flux-operator": [
