@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 16884290,
+            "totalSize": 16893708,
             "nodes": [
                 {
                     "name": "C",
@@ -259,16 +259,16 @@
             ],
             "edges": [
                 {
-                    "size": 11159950
+                    "size": 11164422
                 },
                 {
                     "size": 2655892
                 },
                 {
-                    "size": 2483041
+                    "size": 2487965
                 },
                 {
-                    "size": 184205
+                    "size": 184227
                 },
                 {
                     "size": 171899
@@ -374,7 +374,7 @@
     "flux-framework/flux-pmix": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 722282,
+            "totalSize": 763943,
             "nodes": [
                 {
                     "name": "C",
@@ -411,10 +411,10 @@
             ],
             "edges": [
                 {
-                    "size": 364187
+                    "size": 390817
                 },
                 {
-                    "size": 180943
+                    "size": 195786
                 },
                 {
                     "size": 68314
@@ -426,7 +426,7 @@
                     "size": 26226
                 },
                 {
-                    "size": 9607
+                    "size": 9795
                 },
                 {
                     "size": 6694
