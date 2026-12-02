@@ -8,6 +8,11 @@
         "releases": {
             "nodes": [
                 {
+                    "name": "flux-accounting v0.64.0",
+                    "publishedAt": "2026-12-01T20:51:45Z",
+                    "tagName": "v0.64.0"
+                },
+                {
                     "name": "flux-accounting v0.63.0",
                     "publishedAt": "2026-11-03T17:10:25Z",
                     "tagName": "v0.63.0"
