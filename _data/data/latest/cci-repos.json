@@ -37,19 +37,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 22
+            "totalCount": 21
         },
         "pullRequests_Closed": {
             "totalCount": 269
         },
         "pullRequests_Merged": {
-            "totalCount": 3760
+            "totalCount": 3763
         },
         "issues_Open": {
-            "totalCount": 668
+            "totalCount": 657
         },
         "issues_Closed": {
-            "totalCount": 3123
+            "totalCount": 3135
         },
         "stargazers": {
             "totalCount": 220
@@ -93,13 +93,13 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 33
+            "totalCount": 32
         },
         "pullRequests_Closed": {
             "totalCount": 87
         },
         "pullRequests_Merged": {
-            "totalCount": 718
+            "totalCount": 719
         },
         "issues_Open": {
             "totalCount": 142
@@ -149,13 +149,13 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 11
+            "totalCount": 10
         },
         "pullRequests_Closed": {
             "totalCount": 43
         },
         "pullRequests_Merged": {
-            "totalCount": 602
+            "totalCount": 603
         },
         "issues_Open": {
             "totalCount": 37
@@ -211,7 +211,7 @@
             "totalCount": 4
         },
         "pullRequests_Merged": {
-            "totalCount": 117
+            "totalCount": 118
         },
         "issues_Open": {
             "totalCount": 6

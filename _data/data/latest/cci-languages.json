@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1834690,
+            "totalSize": 1844242,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,19 +98,19 @@
             ],
             "edges": [
                 {
-                    "size": 742429
+                    "size": 743867
                 },
                 {
                     "size": 663492
                 },
                 {
-                    "size": 337471
+                    "size": 345262
                 },
                 {
                     "size": 57346
                 },
                 {
-                    "size": 15148
+                    "size": 15471
                 },
                 {
                     "size": 13329
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 16958354,
+            "totalSize": 16963846,
             "nodes": [
                 {
                     "name": "C",
@@ -259,13 +259,13 @@
             ],
             "edges": [
                 {
-                    "size": 11192973
+                    "size": 11196676
                 },
                 {
                     "size": 2662277
                 },
                 {
-                    "size": 2517071
+                    "size": 2518860
                 },
                 {
                     "size": 184831
@@ -374,7 +374,7 @@
     "flux-framework/flux-pmix": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 763943,
+            "totalSize": 789291,
             "nodes": [
                 {
                     "name": "C",
@@ -411,10 +411,10 @@
             ],
             "edges": [
                 {
-                    "size": 390817
+                    "size": 410147
                 },
                 {
-                    "size": 195786
+                    "size": 201738
                 },
                 {
                     "size": 68314
@@ -426,7 +426,7 @@
                     "size": 26226
                 },
                 {
-                    "size": 9795
+                    "size": 9861
                 },
                 {
                     "size": 6694
