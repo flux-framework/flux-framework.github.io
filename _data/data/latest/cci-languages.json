@@ -610,7 +610,7 @@
     "flux-framework/flux-security": {
         "languages": {
             "totalCount": 6,
-            "totalSize": 931363,
+            "totalSize": 931296,
             "nodes": [
                 {
                     "name": "C",
@@ -639,7 +639,7 @@
             ],
             "edges": [
                 {
-                    "size": 701652
+                    "size": 701585
                 },
                 {
                     "size": 144959
