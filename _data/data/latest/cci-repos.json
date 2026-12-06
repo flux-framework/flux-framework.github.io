@@ -19,7 +19,7 @@
             "spdxId": "LGPL-3.0",
             "url": "http://choosealicense.com/licenses/lgpl-3.0/"
         },
-        "stargazerCount": 220,
+        "stargazerCount": 221,
         "mentionableUsers": {
             "totalCount": 31
         },
@@ -52,7 +52,7 @@
             "totalCount": 3135
         },
         "stargazers": {
-            "totalCount": 220
+            "totalCount": 221
         }
     },
     "flux-framework/flux-sched": {
@@ -205,7 +205,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 2
+            "totalCount": 3
         },
         "pullRequests_Closed": {
             "totalCount": 4
