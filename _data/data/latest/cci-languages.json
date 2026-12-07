@@ -374,7 +374,7 @@
     "flux-framework/flux-pmix": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 789291,
+            "totalSize": 802717,
             "nodes": [
                 {
                     "name": "C",
@@ -397,12 +397,12 @@
                     "color": "#384d54"
                 },
                 {
-                    "name": "Makefile",
-                    "color": "#427819"
-                },
-                {
                     "name": "Python",
                     "color": "#3572A5"
+                },
+                {
+                    "name": "Makefile",
+                    "color": "#427819"
                 },
                 {
                     "name": "Perl",
@@ -426,10 +426,10 @@
                     "size": 26226
                 },
                 {
-                    "size": 9861
+                    "size": 20120
                 },
                 {
-                    "size": 6694
+                    "size": 9861
                 },
                 {
                     "size": 1787
