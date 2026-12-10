@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1844242,
+            "totalSize": 1868181,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,22 +98,22 @@
             ],
             "edges": [
                 {
-                    "size": 743867
+                    "size": 758394
                 },
                 {
-                    "size": 663492
+                    "size": 664580
                 },
                 {
-                    "size": 345262
+                    "size": 349622
                 },
                 {
                     "size": 57346
                 },
                 {
-                    "size": 15471
+                    "size": 16451
                 },
                 {
-                    "size": 13329
+                    "size": 16313
                 },
                 {
                     "size": 3688
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17036452,
+            "totalSize": 17077554,
             "nodes": [
                 {
                     "name": "C",
@@ -259,16 +259,16 @@
             ],
             "edges": [
                 {
-                    "size": 11256312
+                    "size": 11260997
                 },
                 {
-                    "size": 2660142
+                    "size": 2666452
                 },
                 {
-                    "size": 2535785
+                    "size": 2565840
                 },
                 {
-                    "size": 184627
+                    "size": 184679
                 },
                 {
                     "size": 171976
@@ -374,7 +374,7 @@
     "flux-framework/flux-pmix": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 815204,
+            "totalSize": 904874,
             "nodes": [
                 {
                     "name": "C",
@@ -411,10 +411,10 @@
             ],
             "edges": [
                 {
-                    "size": 420170
+                    "size": 494160
                 },
                 {
-                    "size": 204101
+                    "size": 219634
                 },
                 {
                     "size": 68314
@@ -429,7 +429,7 @@
                     "size": 20120
                 },
                 {
-                    "size": 9962
+                    "size": 10109
                 },
                 {
                     "size": 1787

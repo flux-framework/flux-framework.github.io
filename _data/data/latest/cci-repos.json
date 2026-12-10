@@ -43,13 +43,13 @@
             "totalCount": 270
         },
         "pullRequests_Merged": {
-            "totalCount": 3772
+            "totalCount": 3773
         },
         "issues_Open": {
-            "totalCount": 656
+            "totalCount": 655
         },
         "issues_Closed": {
-            "totalCount": 3136
+            "totalCount": 3137
         },
         "stargazers": {
             "totalCount": 221
@@ -102,10 +102,10 @@
             "totalCount": 720
         },
         "issues_Open": {
-            "totalCount": 143
+            "totalCount": 142
         },
         "issues_Closed": {
-            "totalCount": 589
+            "totalCount": 590
         },
         "stargazers": {
             "totalCount": 125
@@ -149,19 +149,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 13
+            "totalCount": 11
         },
         "pullRequests_Closed": {
             "totalCount": 43
         },
         "pullRequests_Merged": {
-            "totalCount": 603
+            "totalCount": 605
         },
         "issues_Open": {
-            "totalCount": 39
+            "totalCount": 38
         },
         "issues_Closed": {
-            "totalCount": 340
+            "totalCount": 341
         },
         "stargazers": {
             "totalCount": 7
@@ -205,19 +205,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 2
+            "totalCount": 1
         },
         "pullRequests_Closed": {
             "totalCount": 4
         },
         "pullRequests_Merged": {
-            "totalCount": 122
+            "totalCount": 124
         },
         "issues_Open": {
-            "totalCount": 6
+            "totalCount": 5
         },
         "issues_Closed": {
-            "totalCount": 45
+            "totalCount": 46
         },
         "stargazers": {
             "totalCount": 4
@@ -248,7 +248,7 @@
             "totalCount": 13
         },
         "forks": {
-            "totalCount": 9
+            "totalCount": 10
         },
         "primaryLanguage": {
             "name": "C"
@@ -261,7 +261,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 0
+            "totalCount": 2
         },
         "pullRequests_Closed": {
             "totalCount": 3
