@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1868181,
+            "totalSize": 1878844,
             "nodes": [
                 {
                     "name": "Shell",
@@ -80,12 +80,12 @@
                     "color": null
                 },
                 {
-                    "name": "Makefile",
-                    "color": "#427819"
-                },
-                {
                     "name": "C",
                     "color": "#555555"
+                },
+                {
+                    "name": "Makefile",
+                    "color": "#427819"
                 },
                 {
                     "name": "Dockerfile",
@@ -98,22 +98,22 @@
             ],
             "edges": [
                 {
-                    "size": 758394
+                    "size": 763581
                 },
                 {
                     "size": 664580
                 },
                 {
-                    "size": 349622
+                    "size": 351183
                 },
                 {
                     "size": 57346
                 },
                 {
-                    "size": 16451
+                    "size": 20000
                 },
                 {
-                    "size": 16313
+                    "size": 16679
                 },
                 {
                     "size": 3688
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17077554,
+            "totalSize": 17157509,
             "nodes": [
                 {
                     "name": "C",
@@ -259,16 +259,16 @@
             ],
             "edges": [
                 {
-                    "size": 11260997
+                    "size": 11300782
                 },
                 {
-                    "size": 2666452
+                    "size": 2701443
                 },
                 {
-                    "size": 2565840
+                    "size": 2570741
                 },
                 {
-                    "size": 184679
+                    "size": 184957
                 },
                 {
                     "size": 171976
