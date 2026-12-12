@@ -37,19 +37,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 20
+            "totalCount": 19
         },
         "pullRequests_Closed": {
             "totalCount": 270
         },
         "pullRequests_Merged": {
-            "totalCount": 3779
+            "totalCount": 3783
         },
         "issues_Open": {
             "totalCount": 654
         },
         "issues_Closed": {
-            "totalCount": 3138
+            "totalCount": 3139
         },
         "stargazers": {
             "totalCount": 221
@@ -149,7 +149,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 12
+            "totalCount": 13
         },
         "pullRequests_Closed": {
             "totalCount": 43
@@ -270,7 +270,7 @@
             "totalCount": 162
         },
         "issues_Open": {
-            "totalCount": 27
+            "totalCount": 29
         },
         "issues_Closed": {
             "totalCount": 51
