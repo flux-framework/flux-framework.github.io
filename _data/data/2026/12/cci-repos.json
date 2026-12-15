@@ -37,16 +37,16 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 19
+            "totalCount": 21
         },
         "pullRequests_Closed": {
             "totalCount": 270
         },
         "pullRequests_Merged": {
-            "totalCount": 3787
+            "totalCount": 3790
         },
         "issues_Open": {
-            "totalCount": 655
+            "totalCount": 656
         },
         "issues_Closed": {
             "totalCount": 3139
@@ -155,7 +155,7 @@
             "totalCount": 43
         },
         "pullRequests_Merged": {
-            "totalCount": 606
+            "totalCount": 607
         },
         "issues_Open": {
             "totalCount": 37
@@ -261,7 +261,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 3
+            "totalCount": 4
         },
         "pullRequests_Closed": {
             "totalCount": 3

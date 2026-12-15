@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1878844,
+            "totalSize": 1882203,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,10 +98,10 @@
             ],
             "edges": [
                 {
-                    "size": 763581
+                    "size": 764593
                 },
                 {
-                    "size": 664580
+                    "size": 666693
                 },
                 {
                     "size": 351183
@@ -113,7 +113,7 @@
                     "size": 20000
                 },
                 {
-                    "size": 16679
+                    "size": 16913
                 },
                 {
                     "size": 3688
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17257928,
+            "totalSize": 17265872,
             "nodes": [
                 {
                     "name": "C",
@@ -259,10 +259,10 @@
             ],
             "edges": [
                 {
-                    "size": 11309631
+                    "size": 11310919
                 },
                 {
-                    "size": 2760801
+                    "size": 2767457
                 },
                 {
                     "size": 2624675
@@ -610,7 +610,7 @@
     "flux-framework/flux-security": {
         "languages": {
             "totalCount": 6,
-            "totalSize": 961228,
+            "totalSize": 966952,
             "nodes": [
                 {
                     "name": "C",
@@ -639,10 +639,10 @@
             ],
             "edges": [
                 {
-                    "size": 726455
+                    "size": 730710
                 },
                 {
-                    "size": 150021
+                    "size": 151490
                 },
                 {
                     "size": 32335
