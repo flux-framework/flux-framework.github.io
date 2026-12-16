@@ -24,7 +24,7 @@
             "totalCount": 31
         },
         "forks": {
-            "totalCount": 70
+            "totalCount": 71
         },
         "primaryLanguage": {
             "name": "C"
@@ -37,13 +37,13 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 21
+            "totalCount": 18
         },
         "pullRequests_Closed": {
-            "totalCount": 270
+            "totalCount": 271
         },
         "pullRequests_Merged": {
-            "totalCount": 3790
+            "totalCount": 3793
         },
         "issues_Open": {
             "totalCount": 656
@@ -149,19 +149,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 13
+            "totalCount": 15
         },
         "pullRequests_Closed": {
             "totalCount": 43
         },
         "pullRequests_Merged": {
-            "totalCount": 607
+            "totalCount": 608
         },
         "issues_Open": {
             "totalCount": 37
         },
         "issues_Closed": {
-            "totalCount": 342
+            "totalCount": 343
         },
         "stargazers": {
             "totalCount": 7
@@ -261,13 +261,13 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 4
+            "totalCount": 3
         },
         "pullRequests_Closed": {
             "totalCount": 3
         },
         "pullRequests_Merged": {
-            "totalCount": 168
+            "totalCount": 170
         },
         "issues_Open": {
             "totalCount": 29

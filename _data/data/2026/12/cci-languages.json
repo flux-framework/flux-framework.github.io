@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1882203,
+            "totalSize": 1903611,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,10 +98,10 @@
             ],
             "edges": [
                 {
-                    "size": 764593
+                    "size": 768634
                 },
                 {
-                    "size": 666693
+                    "size": 684060
                 },
                 {
                     "size": 351183
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17265872,
+            "totalSize": 17288541,
             "nodes": [
                 {
                     "name": "C",
@@ -259,16 +259,16 @@
             ],
             "edges": [
                 {
-                    "size": 11310919
+                    "size": 11311093
                 },
                 {
-                    "size": 2767457
+                    "size": 2782573
                 },
                 {
-                    "size": 2624675
+                    "size": 2632027
                 },
                 {
-                    "size": 184872
+                    "size": 184899
                 },
                 {
                     "size": 171976
@@ -610,7 +610,7 @@
     "flux-framework/flux-security": {
         "languages": {
             "totalCount": 6,
-            "totalSize": 966952,
+            "totalSize": 987825,
             "nodes": [
                 {
                     "name": "C",
@@ -639,19 +639,19 @@
             ],
             "edges": [
                 {
-                    "size": 730710
+                    "size": 746600
                 },
                 {
-                    "size": 151490
+                    "size": 156264
                 },
                 {
                     "size": 32335
                 },
                 {
-                    "size": 30180
+                    "size": 30210
                 },
                 {
-                    "size": 19765
+                    "size": 19944
                 },
                 {
                     "size": 2472
