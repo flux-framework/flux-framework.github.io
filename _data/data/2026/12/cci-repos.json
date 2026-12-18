@@ -21,7 +21,7 @@
         },
         "stargazerCount": 221,
         "mentionableUsers": {
-            "totalCount": 31
+            "totalCount": 32
         },
         "forks": {
             "totalCount": 71
@@ -37,19 +37,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 21
+            "totalCount": 19
         },
         "pullRequests_Closed": {
             "totalCount": 271
         },
         "pullRequests_Merged": {
-            "totalCount": 3795
+            "totalCount": 3799
         },
         "issues_Open": {
-            "totalCount": 656
+            "totalCount": 655
         },
         "issues_Closed": {
-            "totalCount": 3139
+            "totalCount": 3140
         },
         "stargazers": {
             "totalCount": 221
@@ -149,19 +149,19 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 11
+            "totalCount": 10
         },
         "pullRequests_Closed": {
             "totalCount": 45
         },
         "pullRequests_Merged": {
-            "totalCount": 611
+            "totalCount": 614
         },
         "issues_Open": {
-            "totalCount": 38
+            "totalCount": 39
         },
         "issues_Closed": {
-            "totalCount": 344
+            "totalCount": 345
         },
         "stargazers": {
             "totalCount": 7
@@ -205,13 +205,13 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 1
+            "totalCount": 0
         },
         "pullRequests_Closed": {
             "totalCount": 4
         },
         "pullRequests_Merged": {
-            "totalCount": 124
+            "totalCount": 125
         },
         "issues_Open": {
             "totalCount": 5

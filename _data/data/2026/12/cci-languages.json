@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1893282,
+            "totalSize": 1897417,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,13 +98,13 @@
             ],
             "edges": [
                 {
-                    "size": 769694
+                    "size": 780460
                 },
                 {
-                    "size": 672671
+                    "size": 665586
                 },
                 {
-                    "size": 351183
+                    "size": 351531
                 },
                 {
                     "size": 57346
@@ -113,7 +113,7 @@
                     "size": 20000
                 },
                 {
-                    "size": 16913
+                    "size": 17019
                 },
                 {
                     "size": 3688
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17291812,
+            "totalSize": 17311393,
             "nodes": [
                 {
                     "name": "C",
@@ -259,13 +259,13 @@
             ],
             "edges": [
                 {
-                    "size": 11313360
+                    "size": 11316205
                 },
                 {
-                    "size": 2782573
+                    "size": 2796503
                 },
                 {
-                    "size": 2633031
+                    "size": 2635837
                 },
                 {
                     "size": 184899
@@ -374,7 +374,7 @@
     "flux-framework/flux-pmix": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 904874,
+            "totalSize": 934203,
             "nodes": [
                 {
                     "name": "C",
@@ -411,10 +411,10 @@
             ],
             "edges": [
                 {
-                    "size": 494160
+                    "size": 519324
                 },
                 {
-                    "size": 219634
+                    "size": 223737
                 },
                 {
                     "size": 68314
@@ -429,7 +429,7 @@
                     "size": 20120
                 },
                 {
-                    "size": 10109
+                    "size": 10171
                 },
                 {
                     "size": 1787
