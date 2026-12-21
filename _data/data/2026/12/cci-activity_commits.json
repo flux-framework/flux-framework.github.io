@@ -2,10 +2,6 @@
     "flux-framework/dyad": [
         {
             "total": 0,
-            "week": "2025-12-22"
-        },
-        {
-            "total": 0,
             "week": "2025-12-29"
         },
         {
@@ -207,13 +203,13 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-accounting": [
-        {
-            "total": 6,
-            "week": "2025-12-22"
-        },
         {
             "total": 0,
             "week": "2025-12-29"
@@ -417,13 +413,13 @@
         {
             "total": 15,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-coral2": [
-        {
-            "total": 0,
-            "week": "2025-12-22"
-        },
         {
             "total": 0,
             "week": "2025-12-29"
@@ -627,6 +623,10 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-core": [
@@ -842,10 +842,6 @@
     "flux-framework/flux-operator": [
         {
             "total": 0,
-            "week": "2025-12-22"
-        },
-        {
-            "total": 0,
             "week": "2025-12-29"
         },
         {
@@ -1047,6 +1043,10 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-pmix": [
@@ -1262,10 +1262,6 @@
     "flux-framework/flux-python": [
         {
             "total": 0,
-            "week": "2025-12-22"
-        },
-        {
-            "total": 0,
             "week": "2025-12-29"
         },
         {
@@ -1467,13 +1463,13 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-restful-api": [
-        {
-            "total": 0,
-            "week": "2025-12-22"
-        },
         {
             "total": 0,
             "week": "2025-12-29"
@@ -1677,13 +1673,13 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-sched": [
-        {
-            "total": 1,
-            "week": "2025-12-22"
-        },
         {
             "total": 1,
             "week": "2025-12-29"
@@ -1887,13 +1883,13 @@
         {
             "total": 0,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ],
     "flux-framework/flux-security": [
-        {
-            "total": 0,
-            "week": "2025-12-22"
-        },
         {
             "total": 0,
             "week": "2025-12-29"
@@ -2097,6 +2093,10 @@
         {
             "total": 36,
             "week": "2026-12-14"
+        },
+        {
+            "total": 0,
+            "week": "2026-12-21"
         }
     ]
 }
