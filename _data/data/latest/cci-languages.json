@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1897417,
+            "totalSize": 1899487,
             "nodes": [
                 {
                     "name": "Shell",
@@ -101,7 +101,7 @@
                     "size": 780460
                 },
                 {
-                    "size": 665586
+                    "size": 667656
                 },
                 {
                     "size": 351531
@@ -127,7 +127,7 @@
     "flux-framework/flux-coral2": {
         "languages": {
             "totalCount": 7,
-            "totalSize": 911386,
+            "totalSize": 911425,
             "nodes": [
                 {
                     "name": "C",
@@ -163,7 +163,7 @@
                     "size": 366776
                 },
                 {
-                    "size": 269695
+                    "size": 269734
                 },
                 {
                     "size": 220361
@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17359613,
+            "totalSize": 17371595,
             "nodes": [
                 {
                     "name": "C",
@@ -259,16 +259,16 @@
             ],
             "edges": [
                 {
-                    "size": 11327736
+                    "size": 11328424
                 },
                 {
-                    "size": 2829678
+                    "size": 2833640
                 },
                 {
-                    "size": 2645883
+                    "size": 2652375
                 },
                 {
-                    "size": 185185
+                    "size": 186001
                 },
                 {
                     "size": 171958
@@ -280,7 +280,7 @@
                     "size": 30257
                 },
                 {
-                    "size": 29187
+                    "size": 29211
                 },
                 {
                     "size": 20395
