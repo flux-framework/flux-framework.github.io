@@ -21,7 +21,7 @@
         },
         "stargazerCount": 221,
         "mentionableUsers": {
-            "totalCount": 32
+            "totalCount": 31
         },
         "forks": {
             "totalCount": 71
@@ -37,7 +37,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 19
+            "totalCount": 20
         },
         "pullRequests_Closed": {
             "totalCount": 271
@@ -149,7 +149,7 @@
         },
         "parent": null,
         "pullRequests_Open": {
-            "totalCount": 10
+            "totalCount": 11
         },
         "pullRequests_Closed": {
             "totalCount": 45
