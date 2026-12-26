@@ -19,7 +19,7 @@
             "spdxId": "LGPL-3.0",
             "url": "http://choosealicense.com/licenses/lgpl-3.0/"
         },
-        "stargazerCount": 222,
+        "stargazerCount": 223,
         "mentionableUsers": {
             "totalCount": 31
         },
@@ -52,7 +52,7 @@
             "totalCount": 3141
         },
         "stargazers": {
-            "totalCount": 222
+            "totalCount": 223
         }
     },
     "flux-framework/flux-sched": {
@@ -75,7 +75,7 @@
             "spdxId": "LGPL-3.0",
             "url": "http://choosealicense.com/licenses/lgpl-3.0/"
         },
-        "stargazerCount": 126,
+        "stargazerCount": 127,
         "mentionableUsers": {
             "totalCount": 28
         },
@@ -108,7 +108,7 @@
             "totalCount": 590
         },
         "stargazers": {
-            "totalCount": 126
+            "totalCount": 127
         }
     },
     "flux-framework/flux-accounting": {
