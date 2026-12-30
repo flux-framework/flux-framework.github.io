@@ -186,7 +186,7 @@
     "flux-framework/flux-core": {
         "languages": {
             "totalCount": 17,
-            "totalSize": 17377300,
+            "totalSize": 17385445,
             "nodes": [
                 {
                     "name": "C",
@@ -259,13 +259,13 @@
             ],
             "edges": [
                 {
-                    "size": 11333654
+                    "size": 11340047
                 },
                 {
                     "size": 2834115
                 },
                 {
-                    "size": 2652375
+                    "size": 2654127
                 },
                 {
                     "size": 186001
