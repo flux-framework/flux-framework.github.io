@@ -61,7 +61,7 @@
     "flux-framework/flux-accounting": {
         "languages": {
             "totalCount": 8,
-            "totalSize": 1899873,
+            "totalSize": 1899385,
             "nodes": [
                 {
                     "name": "Shell",
@@ -98,10 +98,10 @@
             ],
             "edges": [
                 {
-                    "size": 780460
+                    "size": 780976
                 },
                 {
-                    "size": 668042
+                    "size": 667038
                 },
                 {
                     "size": 351531
